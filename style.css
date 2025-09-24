@@ -1,0 +1,602 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap");
+
+/* Font Family */
+@font-face {
+  font-family: Sangblue;
+  src: url("./font/SangBleu\ Sunrise.ttf");
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none !important;
+  display: inline-block;
+  transition: all 0.3s ease; 
+}
+
+a:hover {
+  opacity: 0.8; 
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.3s ease; 
+}
+
+button:hover {
+  opacity: 0.9; 
+}
+
+:root {
+  --primary-color: #eae4ea;
+  --secondary-color: #aa6aaa;
+}
+
+.container {
+  max-width: 1428px !important;
+}
+
+h1 {
+  font-size: 54px;
+}
+
+h2 {
+  font-size: 50px;
+}
+
+.title {
+  font-size: 20px;
+}
+
+/* Header section */
+header {
+  position: relative;
+  z-index: 1;
+}
+
+.nav-logo {
+  width: 224px;
+}
+
+.nav-logo > a > img {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+}
+
+.nav-btn {
+  margin-left: 33px;
+}
+
+.nav-btn > a {
+  padding: 16px 14px;
+  border-radius: 50px;
+  border: 1px solid #e5dce5;
+  background: var(--primary-color);
+  color: black;
+  transition: all 0.3s ease; 
+}
+
+.nav-btn > a:hover {
+  background: var(--secondary-color);
+  color: white;
+}
+
+.nav-btn-sm {
+  display: none;
+}
+
+.offcanvas {
+  flex-direction: row;
+   margin-bottom: 15px;
+}
+
+/* .btn-contact {
+  padding: 12px 24px;
+  border-radius: 50px;
+  border: 1px solid #e5dce5;
+  background: var(--primary-color);
+  color: black;
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.btn-contact:hover {
+  background: var(--secondary-color);
+  color: white;
+} */
+
+
+.navbar-nav .nav-item {
+  margin-bottom: 10px; 
+}
+
+.navbar-nav .btn-contact {
+   padding: 4px 20px;
+  border-radius: 50px;
+  border: 1px solid #e5dce5;
+  background: var(--primary-color);
+  color: black !important;
+  transition: all 0.3s ease;
+  margin: 0;              
+  line-height: 1.5; 
+ 
+}
+
+.navbar-nav .btn-contact:hover {
+  background: var(--secondary-color);
+  color: white;
+}
+
+/* Hero section */
+.hero-section {
+  padding: 0 50px;
+  position: relative;
+  top: -48px;
+}
+
+.hero-wrapper {
+  background: url(./ASSESTS/hero\ image\ 1.png) no-repeat center/cover;
+  border-radius: 20px;
+  padding-top: 48px;
+}
+
+.hero-content {
+  text-align: center;
+}
+
+.hero-content > p {
+  margin-block: 22px 30px;
+}
+
+.hero-content > a {
+  padding: 20px 24px;
+  border-radius: 50px;
+  background: var(--secondary-color);
+  color: white;
+  margin-bottom: 36px;
+  transition: all 0.3s ease; 
+}
+
+.hero-content > a:hover {
+  background: var(--primary-color);
+  color: black;
+}
+
+.hero-img {
+  border: 1px solid #ffffff;
+  border-radius: 24px 24px 0 0;
+  padding: 13px 13px 0 13px;
+  margin: 0 auto;
+  max-width: 1140px;
+}
+
+.hero-img > img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+/* Property section */
+.property-section {
+  padding: 81px 0;
+}
+
+.fig-1 > h2 {
+  max-width: 513px;
+  font-size: 50px;
+  margin-bottom: 80px;
+}
+
+.fig-img {
+  max-width: 475px;
+  max-height: 609px;
+}
+
+.fig-img > img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.fig-2 {
+  max-width: 440px;
+  max-height: 415px;
+}
+
+.fig-2 > img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+}
+
+.fig-2 + p {
+  margin-block: 72px 77px;
+  max-width: 499px;
+}
+
+.fig-btn > a {
+  padding: 15px 41px;
+  background: var(--secondary-color);
+  color: white;
+  border-radius: 100px;
+  transition: all 0.3s ease; 
+}
+
+.fig-btn > a:hover {
+  background: var(--primary-color);
+  color: black;
+}
+
+/* Build section */
+.build-section {
+  background-color: rgba(231, 229, 230, 0.519);
+  padding: 100px 0;
+}
+
+.card-img2 {
+  max-width: 360px;
+  height: 356px;
+  margin: 0 auto;
+}
+
+.card-img2 > img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.right-arrow {
+  margin-left: 4px;
+}
+
+.card-color {
+  background: #eae4ea;
+  padding: 57px 28px 30px !important;
+  height: 356px;
+  border-radius: 10px;
+  max-width: 360px;
+  margin: 0 auto;
+}
+
+.card-color .contact-button {
+  color: black;
+}
+
+.card-color-2 {
+  background: var(--secondary-color);
+  padding: 57px 28px 30px !important;
+  height: 356px;
+  max-width: 360px;
+  border-radius: 10px;
+  color: white;
+  margin: 0 auto;
+}
+
+.card-color-2 .contact-button {
+  color: white;
+}
+
+.contact-button {
+  margin-top: 90px;
+  transition: all 0.3s ease; 
+}
+
+.contact-button:hover {
+  opacity: 0.8;
+}
+
+/* Footer Section */
+.footer-section {
+  padding: 0 16px;
+  background: #18212d;
+}
+
+.foot-link {
+  font-size: 16px;
+  color: #ffffff;
+  font-weight: 500;
+  transition: color 0.3s ease; 
+}
+
+.foot-link:hover {
+  color: var(--secondary-color);
+}
+
+.list-item > li {
+  margin-bottom: 24px;
+}
+
+.foot-top {
+  font-size: 18px;
+  color: #ffffff;
+  margin-bottom: 15px;
+  transition: color 0.3s ease; 
+}
+
+.foot-top:hover {
+  color: var(--secondary-color);
+}
+
+.top::after {
+  position: absolute;
+  content: "";
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  width: 52px;
+  background-color: #ffffff;
+}
+
+.sub-sec {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+#email {
+  background: transparent;
+  border-radius: 50px;
+  border: 1px solid #eefdf8;
+  padding: 12px 14px;
+  flex-grow: 1;
+  min-width: 120px;
+}
+
+.tel {
+  background-color: #aa6aaa;
+  height: 46px;
+  width: 46px;
+  padding: 12px 9px;
+  border: none; 
+  border-radius: 50%;
+  transition: all 0.3s ease; 
+}
+
+.tel:hover {
+  background-color: var(--primary-color);
+}
+
+.py-icon {
+  padding: 8px;
+  height: 41px;
+  width: 41px;
+}
+
+.rounded-circle {
+  height: 41px;
+  width: 41px;
+}
+
+.rounded-circle > a > img,
+.rounded-circle > a {
+  height: 100%;
+  width: 100%;
+  object-fit: contain;
+  transition: opacity 0.3s ease; 
+}
+
+.rounded-circle > a:hover {
+  opacity: 0.8;
+}
+
+.foot-logo {
+  max-width: 195px;
+  height: fit-content;
+}
+
+.container-fluid hr {
+  background: #eeeeee;
+  height: 3px !important;
+}
+
+.end {
+  max-width: 322px;
+  font-size: 14px;
+  color: #ffffff;
+}
+
+.end a {
+  color: var(--secondary-color);
+  transition: color 0.3s ease; 
+}
+
+.end a:hover {
+  color: var(--primary-color);
+}
+
+/* breakpoint */
+@media screen and (max-width: 992px) {
+  /* Header section */
+  .nav-btn {
+    margin: 0;
+    text-align: center;
+  }
+
+  .nav-btn > a {
+    background: white;
+    border: 1px solid black;
+  }
+}
+
+@media screen and (max-width: 767.98px) {
+  /* Header section */
+  header {
+    padding: 40px 0;
+  }
+
+  .nav-logo {
+    width: 125px;
+    height: 59px;
+  }
+
+  /*Hero section */
+  .hero-section {
+    padding: 0 14px;
+  }
+
+  /* Property section */
+  h2 {
+    font-size: 32px;
+  }
+
+  .fig-1 > h2 {
+    margin: 0 auto;
+    text-align: center;
+    font-size: 32px;
+  }
+
+  .fig-img {
+    margin: 0 auto;
+    margin-top: 18px;
+  }
+
+  .fig-2 {
+    margin: 0 auto;
+  }
+
+  .fig-2 + p {
+    margin: 0 auto;
+    text-align: center;
+    margin-block: 18px;
+  }
+
+  .fig-btn {
+    text-align: center;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  /* Footer section */
+  .list-item {
+    text-align: center;
+  }
+
+  .top::after {
+    display: none;
+  }
+
+  .top {
+    text-align: center;
+  }
+
+  ol,
+  ul {
+    padding-left: 0 !important;
+  }
+
+  .py-ic {
+    justify-content: center !important;
+  }
+
+  .foot-logo {
+    margin: 0 auto 20px;
+  }
+}
+
+@media screen and (max-width: 320px) {
+ 
+  header {
+    padding: 20px 0;
+  }
+
+  .nav-logo {
+    width: 100px;
+    height: auto;
+  }
+
+  .navbar-nav .nav-item {
+    margin-bottom: 8px; 
+  }
+
+  .navbar-nav .btn-contact {
+    padding: 8px 16px;
+    font-size: 14px; 
+  }
+
+  /* Hero section */
+  .hero-section {
+    padding: 0 16px;
+    top: -20px;
+  }
+
+  .hero-content h1 {
+    font-size: 28px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+  }
+
+  .hero-content > a {
+    padding: 12px 18px;
+    font-size: 14px;
+  }
+
+  /* Property section */
+  h2 {
+    font-size: 24px;
+  }
+
+  .fig-1 > h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+
+  .fig-btn > a {
+    padding: 12px 24px;
+    font-size: 14px;
+  }
+
+  /* Build cards */
+  .card-color,
+  .card-color-2 {
+    padding: 30px 16px;
+    height: auto;  /* let them shrink naturally */
+  }
+
+  .contact-button {
+    margin-top: 30px; /* less spacing */
+    font-size: 14px;
+  }
+
+  /* Footer */
+  .footer-section {
+    padding: 20px 10px;
+  }
+
+  .foot-link {
+    font-size: 14px;
+  }
+
+  .foot-top {
+    font-size: 16px;
+  }
+
+  #email {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+
+  .tel {
+    height: 38px;
+    width: 38px;
+    padding: 8px;
+  }
+
+  .rounded-circle {
+    height: 35px;
+    width: 35px;
+  }
+
+  .end {
+    font-size: 12px;
+    text-align: center;
+    max-width: 100%;
+  }
+}
